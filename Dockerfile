@@ -9,3 +9,4 @@ RUN cd frontend && npm ci --no-audit --no-fund
 WORKDIR /app
 ENTRYPOINT []
 CMD ["bash"]
+RUN sed -i '/skip-name-resolve/d' /etc/mysql/conf.d/docker.cnf
